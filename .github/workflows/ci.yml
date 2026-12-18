@@ -48,7 +48,7 @@ jobs:
           fail-on-error: false
       - name: Comment CI insights on the PR
         if: always() && github.event_name == 'pull_request' && matrix.node-version == 24
-        uses: rusty-crab-labs/barnacle@v0.1.3
+        uses: rusty-crab-labs/barnacle@v0
         with:
           flag: ts
           junit: junit.xml
