@@ -5,6 +5,7 @@
 [![npm](https://img.shields.io/npm/v/react-fetch-streams.svg?style=flat-square)](https://www.npmjs.com/package/react-fetch-streams)
 [![CI](https://img.shields.io/github/actions/workflow/status/rolandjitsu/react-fetch-streams/ci.yml?branch=master&label=ci&style=flat-square)](https://github.com/rolandjitsu/react-fetch-streams/actions/workflows/ci.yml)
 [![Coveralls Github Branch](https://img.shields.io/coveralls/github/rolandjitsu/react-fetch-streams/master?style=flat-square)](https://coveralls.io/github/rolandjitsu/react-fetch-streams?branch=master)
+[![Barnacle](https://api.barnacleci.dev/badge/rolandjitsu/react-fetch-streams.svg?style=flat-square)](https://app.barnacleci.dev/rolandjitsu/react-fetch-streams)
 
 # Table of Contents
 
